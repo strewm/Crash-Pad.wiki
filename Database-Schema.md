@@ -31,7 +31,7 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| rentalId      | integer       | not null, foreign key  |
+| listingId      | integer       | not null, foreign key  |
 | water         | boolean       | default false  |
 | electricity   | boolean       | default false  |
 | kitchen       | boolean       | default false  |
@@ -44,7 +44,7 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| rentalId      | integer       | not null, foreign key  | 
+| listingId      | integer       | not null, foreign key  | 
 | url           | varchar       | not null  | 
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
