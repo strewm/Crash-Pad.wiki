@@ -16,14 +16,13 @@ This page displays a signup form with username, email, and password
 
 ## `/`
 
-If user is not logged in, the home, login, and sign up buttons will display in the navigation bar on a splash page. If the user IS logged in, the user home and profile dropdown will display in the navigation bar on a home page.
+If user is not logged in, the home, login, and sign up buttons will display in the navigation bar on a splash page.
+
+If the user IS logged in, the user home and profile dropdown will display in the navigation bar on a home page. The profile dropdown will contain a log out button that will terminate the user's session and redirect to the homepage. The user will see a display of all site listings, and will be able to navigate to a /listings route to see their own listings.
 
   * `GET /`
-
-## `/`
-If the user IS logged in, the user will see a list of all of their tasks, a log-out button(this will terminate the users session and redirect to the homepage), and a navbar containing their lists and contacts. On this page as a logged in user, the user will be able to add, edit, and delete tasks, lists, comments, and contacts without refreshing/reloading the page.
-  * `GET /app`
   * `POST /users/logout`
+
 
 ## API Routes on `/`
   * `GET /tasks`
