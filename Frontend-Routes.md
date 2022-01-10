@@ -1,31 +1,31 @@
 # User-facing routes
 
-### `/login`
+## `/login`
 
 This page displays a login form with username/email and password:
 
   * `GET /users/login`
   * `POST /users/login`
 
-### `/signup`
+## `/signup`
 
 This page displays a signup form with username, email, and password
 
   * `GET /users/signup`
   * `POST /users/signup`
 
-### `/`
+## `/`
 
 If user is not logged in, the home, login, and sign up buttons will display in the navigation bar on a splash page. If the user IS logged in, the user home and profile dropdown will display in the navigation bar on a home page.
 
   * `GET /`
 
-### `/app`
+## `/`
 If the user IS logged in, the user will see a list of all of their tasks, a log-out button(this will terminate the users session and redirect to the homepage), and a navbar containing their lists and contacts. On this page as a logged in user, the user will be able to add, edit, and delete tasks, lists, comments, and contacts without refreshing/reloading the page.
   * `GET /app`
   * `POST /users/logout`
 
-### API Routes on `/app`
+## API Routes on `/`
   * `GET /tasks`
   * `POST /tasks`
   * `PUT /tasks/:id`
