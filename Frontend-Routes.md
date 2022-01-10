@@ -25,19 +25,16 @@ If the user IS logged in, the user home and profile dropdown will display in the
 
 
 ## API Routes on `/`
-  * `GET /tasks`
-  * `POST /tasks`
-  * `PUT /tasks/:id`
-  * `PATCH /tasks/:id`
-  * `DELETE /tasks/:id`
-  * `POST /lists`
-  * `PUT /lists/:id`
-  * `DELETE /lists/:id`
-  * `GET /tasks/:id/comments`
-  * `POST /comments`
-  * `PUT /comments/:id`
-  * `DELETE /comments/:id`
-  * `GET /contacts`
-  * `POST /contacts`
-  * `DELETE /contacts/:id`
+  * `GET /listings`
+  * `POST /listings`
+  * `PUT /listings/:id`
+  * `DELETE /listings/:id`
+  * `GET /listings/amenities`
+  * `POST /listings/amenities`
+  * `PUT /listings/amenities/:id`
+  * `DELETE /listings/amenities/:id`
+  * `GET /listings/images`
+  * `POST /listings/images`
+  * `PUT /listings/images/:id`
+  * `DELETE /listings/images/:id`
 
