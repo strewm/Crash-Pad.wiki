@@ -38,7 +38,7 @@
 | shower        | boolean       | default false  |
 | toilet        | boolean       | default false  |
 
-* `rentalId` references `Rentals` table
+* `listingId` references `Listings` table
 
 # Images
 | Column Name   | Data Type     | Details |
@@ -49,4 +49,4 @@
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-* `userId` references `Users` table
+* `listingId` references `Listings` table
