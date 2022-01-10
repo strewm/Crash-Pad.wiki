@@ -8,7 +8,7 @@
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-# Listings
+# Listings (Rentals)
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
