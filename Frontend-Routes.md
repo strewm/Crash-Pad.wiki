@@ -35,7 +35,6 @@ If the user IS logged in, the user home and profile dropdown will display in the
   * `POST /listings/:listingId/images`
   * `PUT /listings/:listingId/images/:id`
   * `DELETE /listings/:listingId/images/:id`
-
   * `GET /listings/:listingId/amenities`
   * `POST /listings/:listingId/amenities`
   * `PUT /listings/:listingId/amenities/:id`
