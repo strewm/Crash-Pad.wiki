@@ -8,16 +8,16 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /listings/:id`
   * `DELETE /listings/:id`
 
-## Amenities
-* A logged in user may get, add, edit, and delete their own amenities on a listing that belongs to them without causing a refresh/redirect.
-  * `GET /listings/amenities`
-  * `POST /listings/amenities`
-  * `PUT /listings/amenities/:id`
-  * `DELETE /listings/amenities/:id`
-
-## Images
+## BONUS: Images
 * A logged in user may get, add, edit, and delete their own amenities on a listing that belongs to them without causing a refresh/redirect.
   * `GET /listings/images`
   * `POST /listings/images`
   * `PUT /listings/images/:id`
   * `DELETE /listings/images/:id`
+
+## BONUS: Amenities
+* A logged in user may get, add, edit, and delete their own amenities on a listing that belongs to them without causing a refresh/redirect.
+  * `GET /listings/amenities`
+  * `POST /listings/amenities`
+  * `PUT /listings/amenities/:id`
+  * `DELETE /listings/amenities/:id`
