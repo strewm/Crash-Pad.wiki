@@ -31,12 +31,14 @@ If the user IS logged in, the user home and profile dropdown will display in the
   * `DELETE /listings/:id`
 
 ## BONUS: API Routes on `/`
-  * `GET /listings/amenities`
-  * `POST /listings/amenities`
-  * `PUT /listings/amenities/:id`
-  * `DELETE /listings/amenities/:id`
-  * `GET /listings/images`
-  * `POST /listings/images`
-  * `PUT /listings/images/:id`
-  * `DELETE /listings/images/:id`
+  * `GET /listings/:listingId/images`
+  * `POST /listings/:listingId/images`
+  * `PUT /listings/:listingId/images/:id`
+  * `DELETE /listings/:listingId/images/:id`
+
+  * `GET /listings/:listingId/amenities`
+  * `POST /listings/:listingId/amenities`
+  * `PUT /listings/:listingId/amenities/:id`
+  * `DELETE /listings/:listingId/amenities/:id`
+
 
