@@ -27,7 +27,18 @@
 
 * `userId` references `Users` table
 
-# Amenities
+# BONUS: Images
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| id            | integer       | not null, primary key  | 
+| listingId      | integer       | not null, foreign key  | 
+| url           | varchar       | not null  | 
+| created_at	| datetime	| not null  |
+| updated-at	| datetime	| not null  |
+
+* `listingId` references `Listings` table
+
+# BONUS: Amenities
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
@@ -37,16 +48,5 @@
 | kitchen       | boolean       | default false  |
 | shower        | boolean       | default false  |
 | toilet        | boolean       | default false  |
-
-* `listingId` references `Listings` table
-
-# Images
-| Column Name   | Data Type     | Details |
-| ------------- | ------------- | ------------- |
-| id            | integer       | not null, primary key  | 
-| listingId      | integer       | not null, foreign key  | 
-| url           | varchar       | not null  | 
-| created_at	| datetime	| not null  |
-| updated-at	| datetime	| not null  |
 
 * `listingId` references `Listings` table
