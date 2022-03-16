@@ -46,6 +46,7 @@
 | pets allowed  | boolean       | default false  |
 | campfire      | boolean       | default false  |
 | water         | boolean       | default false  |
+| electricity   | boolean       | default false  |
 | shower        | boolean       | default false  |
 | toilet        | boolean       | default false  |
 
