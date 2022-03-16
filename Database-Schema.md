@@ -42,7 +42,8 @@
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| listingId      | integer       | not null, foreign key  |
+| listingId     | integer       | not null, foreign key  |
+| pets allowed  | boolean       | default false  |
 | water         | boolean       | default false  |
 | electricity   | boolean       | default false  |
 | kitchen       | boolean       | default false  |
